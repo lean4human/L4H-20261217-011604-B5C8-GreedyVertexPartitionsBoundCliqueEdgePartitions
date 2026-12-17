@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011604-B5C8-GreedyVertexPartitionsBoundCliqueEdgePartitions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "feb56d4df660684c28ae58adbfa913a7a52b1263aa34ab618e92871c7a705acc",
+      "source": {
+        "revision": "6761731dce039378e26eedef66ce7303c7e5bd87",
+        "path": "README.md",
+        "sha256": "335fbbcac16f549fa54b0adab3b8248b2d2992a619964d111f22f5d013a2057c",
+        "authors": [
+          "Ervin Győri",
+          "Balázs Keszegh"
+        ],
+        "locator": "Section 3, Conjecture 2, p. 9, its edge-disjoint packing inequality as explicitly re-posed in He–Ma–Wang–Zu, Section 4, final paragraph, p. 11.",
+        "prior_credit": "Győri and Keszegh proposed the edge-disjoint packing bound. He, Ma, Wang and Zu explicitly re-posed that inequality, after giving counterexamples to the total-triangle inequality."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a four-clique-free simple graph with $n$ vertices and $k$ edges. For every greedy partition of its vertices into $r$ cliques, does $G$ admit an edge partition into $c$ cliques satisfying $$c+2\\max\\{0,k-r(n-r)\\}\\le k?$$",
+          "title": "A clique partition bound from greedy vertex partitions of four-clique-free graphs",
+          "value": "The bound tests how much the vertex partition can improve the estimate from the edge excess alone. Each packed triangle decreases the required number of pieces by two."
+        },
+        "zh": {
+          "statement": "设无四团简单图 $G$ 有 $n$ 个顶点、$k$ 条边。对它的每个由 $r$ 个团组成的贪心顶点划分，是否都存在一个由 $c$ 个团组成的边划分，满足 $$c+2\\max\\{0,k-r(n-r)\\}\\le k?$$",
+          "title": "由无四团图的贪心顶点划分给出的团划分上界",
+          "value": "这个上界检验贪心顶点划分能在仅由边数超额得到的估计上改进多少。每打包一个边不交三角形，所需部分就减少两个。"
+        }
+      }
+    }
+  }
 }
